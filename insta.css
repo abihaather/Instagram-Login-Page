@@ -1,0 +1,40 @@
+*{
+    margin: auto;
+    padding: 0;
+}
+h1{
+    font-family: cursive ;
+    margin: auto;
+}
+#abc {
+    display: flex;
+}
+.a{
+  height: 30px;
+    width:250px ;
+}
+button{
+    background-color: rgb(107, 174, 208);
+    color: white;
+    border-radius: 400px;
+}
+.hg{
+    display: inline-block;
+    width: 100px;
+}
+a {
+    color: rgb(12, 12, 229);
+}
+#cd{
+    width: 15px;
+}
+#aaa{
+    display: inline-block;
+    color: rgb(13, 13, 227);
+}
+#jjj{
+    display: flex;
+    justify-content: space-evenly;
+    font-size: large;
+
+}
